@@ -32,7 +32,7 @@ async function login(username, password) {
       console.log(username, password);
       return true;
     } else {
-      console.log("Failed to login with the give credentials");
+      console.log("Failed to login with the given credentials");
     }
   } catch (error) {
     console.error("Error:", error.message);
